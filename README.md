@@ -83,7 +83,8 @@ smart-factory-dashboard/
 
 🚀 **Getting Started**
 1️⃣ Clone the repo
-git clone https://github.com/your-username/smart-factory-dashboard.git
+git clone https://github.com/Rachit-sahu/Smart-factory-dashboard/blob/main/README.md
+
 cd smart-factory-dashboard
 
 2️⃣ Install dependencies
