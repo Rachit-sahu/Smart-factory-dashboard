@@ -1,6 +1,16 @@
 🏭 **Smart Factory Monitoring Dashboard**
 
 A Streamlit-based smart factory monitoring system for real-time production tracking, OEE analysis, and IoT device monitoring. The dashboard helps operations managers track efficiency, identify bottlenecks, and maintain optimal equipment performance across multiple production lines.
+<img width="1884" height="787" alt="Screenshot (25)" src="https://github.com/user-attachments/assets/3d09ac00-c8e7-4fea-81d1-3de2dfdf5f4b" />
+<img width="1903" height="795" alt="Screenshot (27)" src="https://github.com/user-attachments/assets/c6fd1067-bda9-4f9a-8046-a2aa64acd1d6" />
+<img width="1874" height="792" alt="Screenshot (26)" src="https://github.com/user-attachments/assets/27f31572-122e-40d2-bae1-ba8e5c5f9f1e" />
+<img width="1920" height="791" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/586976d4-090c-4d07-809e-f63f06ee7d9e" />
+<img width="1885" height="802" alt="Screenshot (29)" src="https://github.com/user-attachments/assets/a31c55dd-2e37-4ed0-8e64-88d4d7e1f1da" />
+
+
+
+
+
 
 📌 **Features**
 
