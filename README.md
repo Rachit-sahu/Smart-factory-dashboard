@@ -82,6 +82,7 @@ smart-factory-dashboard/
 │── README.md             # Project documentation
 
 🚀 **Getting Started**
+
 1️⃣ Clone the repo
 git clone https://github.com/Rachit-sahu/Smart-factory-dashboard/blob/main/README.md
 
